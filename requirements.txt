@@ -1,0 +1,4 @@
+selenium
+pydantic
+pydantic-collections
+requests
