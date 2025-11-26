@@ -1,3 +1,6 @@
+"""## Типы, необходимые для работы с `урокцифры` для получения сертификата
+"""
+
 import datetime
 from pydantic import BaseModel
 
